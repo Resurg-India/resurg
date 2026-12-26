@@ -1,0 +1,20 @@
+Photos in this folder are from Unsplash (https://unsplash.com) and are used under the
+Unsplash License: free for commercial and non-commercial use, no attribution required.
+They were cropped, lightly colour-graded and compressed for this site.
+
+hero.webp      https://images.unsplash.com/photo-1766297248071-dfa7a5bc9b87
+hero-data.webp https://images.unsplash.com/photo-1666214280250-41f16ba24a26
+why1.webp     https://images.unsplash.com/photo-1686624386665-4cd01b96d0f6
+why2.webp     https://images.unsplash.com/photo-1707944746033-0232ca340fc6
+summer.webp   https://images.unsplash.com/photo-1571260899304-425eee4c7efc
+online.webp   https://images.unsplash.com/photo-1758876201901-68f8f413bf4c
+gal1.webp     https://images.unsplash.com/photo-1579165466949-3180a3d056d5
+gal2.webp     https://images.unsplash.com/photo-1630959305790-4c956ce6c0b6
+gal3.webp     https://images.unsplash.com/photo-1652787544912-137c7f92f99b
+band.webp     https://images.unsplash.com/photo-1758270705482-cee87ea98738
+about1.webp   https://images.unsplash.com/photo-1653566031535-bcf33e1c2893
+about2.webp   https://images.unsplash.com/photo-1652787542567-f86c0b4c0269
+banner.webp   https://images.unsplash.com/photo-1551288049-bebda4e38f71
+career1.webp  https://images.unsplash.com/photo-1612349316228-5942a9b489c2
+career2.webp  https://images.unsplash.com/photo-1766297246931-7b861269dab0
+career3.webp  https://images.unsplash.com/photo-1778918006809-82a60e7a954b
